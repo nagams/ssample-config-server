@@ -4,11 +4,9 @@ server:
 
 spring:
   application:
-    name: ssample
+    name: ssample-config-server
   cloud:
     config:
       server:
-        git.uri: file://${user.home}/config-repo
-
-ssample:
-  foo: bar
+        git:
+          uri: file:///home/naga/projects/spring/config-repo
