@@ -38,3 +38,7 @@ dependencyManagement {
 tasks.named('test') {
 	useJUnitPlatform()
 }
+
+bootBuildImage {
+    imageName = "nagams/spring-cloud-server:1.0.0"
+}

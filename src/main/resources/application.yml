@@ -9,4 +9,5 @@ spring:
     config:
       server:
         git:
-          uri: file:///home/naga/projects/spring/config-repo
+          uri: https://github.com/nagams/config-repo.git
+          clone-on-start: true
